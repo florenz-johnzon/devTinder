@@ -1,0 +1,17 @@
+{
+  "name": "devtinder",
+  "version": "1.0.0",
+  "description": "Tinder for developers",
+  "main": "index.js",
+  "scripts": {
+"start": "nodemon src/app.js"  },
+  "keywords": [
+    "nodejs",
+    "javascript"
+  ],
+  "author": "Anna Johnson",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
